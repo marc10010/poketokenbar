@@ -14,7 +14,7 @@ enum ZoneTests: TestSuite {
         ("con cualquier progreso, la zona actual está abierta", testCurrentZoneIsAlwaysOpen),
         ("el tier de legendarios no se sortea con ningún rango", testLegendaryTierIsNeverRolled),
         ("sorteando de verdad, todo lo que sale vive donde estás", testSpawnStaysInsideTheZone),
-        ("solo Mew se queda sin ruta ni precursor", testOnlyMewIsOrphan),
+        ("solo los legendarios de evento se quedan sin ruta ni precursor", testOnlyEventLegendariesAreOrphans),
         ("lo que no tiene zona no se caza", testWhatHasNoZoneIsNotHuntable),
         ("una zona de una sola rareza reparte a partes iguales", testUniformInsideASingleTierZone),
         ("una zona no cuela legendarios ni formas evolucionadas", testZoneExcludesWhatNeverSpawns),
@@ -230,7 +230,7 @@ enum ZoneTests: TestSuite {
     static func testCoverage() {
         var covered = catalog.unassigned
         for zone in catalog.all { covered.formUnion(zone.species) }
-        expectEqual(covered.count, 251, "faltan: \(Set(1...251).subtracting(covered).sorted())")
+        expectEqual(covered.count, dex.all.count, "faltan: \(Set(1...dex.all.count).subtracting(covered).sorted())")
         expectGreaterThan(catalog.all.count, 20)
     }
 
@@ -240,7 +240,10 @@ enum ZoneTests: TestSuite {
             for id in zone.species {
                 expectNotNil(dex[id], "\(zone.id) referencia #\(id), que no está en la Pokédex")
             }
-            expectTrue(["johto", "kanto"].contains(zone.region), "\(zone.id): región \(zone.region)")
+            expectTrue(
+                GameRules.regionsByGeneration.map { $0.lowercased() }.contains(zone.region),
+                "\(zone.id): región \(zone.region)"
+            )
         }
     }
 
@@ -357,21 +360,22 @@ enum ZoneTests: TestSuite {
         }
     }
 
-    static func testOnlyMewIsOrphan() {
+    static func testOnlyEventLegendariesAreOrphans() {
         // Sin zona y sin precursor: no hay forma de conseguirlo salvo la red de
-        // seguridad o un hito. Si esta lista crece, algo se rompió.
+        // seguridad o un hito. Si esta lista crece, algo se rompió. Jirachi y
+        // Deoxys solo salen por evento, como Mew.
         let huerfanos = catalog.unassigned
             .compactMap { dex[$0] }
             .filter { $0.isBaseForm }
             .map(\.id)
             .sorted()
-        expectEqual(huerfanos, [151], "solo Mew: \(huerfanos)")
+        expectEqual(huerfanos, [151, 385, 386], "solo Mew, Jirachi y Deoxys: \(huerfanos)")
     }
 
     /// Lo que no tiene zona no se caza: con el bombo global existía una red
     /// que las ofrecía en el tier más difícil, y con la zona como único bombo
-    /// esa red no tiene dónde engancharse. No se pierde nada, porque de las 58
-    /// sin zona la única forma base es Mew, que es un hito.
+    /// esa red no tiene dónde engancharse. No se pierde nada, porque las únicas
+    /// formas base sin zona son legendarios de evento, que van por hito.
     static func testWhatHasNoZoneIsNotHuntable() {
         let sinZona = catalog.unassigned.compactMap { dex[$0] }
         expectTrue(

@@ -105,10 +105,10 @@ enum SpawnServiceTests: TestSuite {
                 "\(deep.name) debería pesar más que \(shallow.name)"
             )
         }
-        let ultima = try? unwrap(ordenadas.last)
+        let ultima = try? unwrap(ordenadas.last { $0.region != "hoenn" })
         if let ultima {
             let ratio = Double(zones.hp(of: ultima)) / GameRules.zoneBaseHP
-            expectEqual(ratio, 6, accuracy: 0.35, "de punta a punta la curva multiplica por seis")
+            expectEqual(ratio, 6, accuracy: 0.35, "de Kanto al final de Johto la curva multiplica por seis")
         }
     }
 

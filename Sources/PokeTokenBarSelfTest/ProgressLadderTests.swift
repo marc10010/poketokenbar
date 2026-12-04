@@ -81,8 +81,11 @@ enum ProgressLadderTests: TestSuite {
         let steps = ladder.steps(medals: 16, wonLeagues: ["kanto", "johto"])
         let texto = steps.flatMap(\.unlocks).joined(separator: " | ")
 
-        // Toda zona que no sea la inicial debe anunciarse en algún escalón.
+        // Toda zona que no sea la inicial debe anunciarse en algún escalón, si
+        // su región ya tiene gimnasios: sin ellos no hay forma de llegar.
+        let reachable = Set(GymCatalog.shared.regions)
         for zone in zones.all where zone.unlock.requiredMedals > 0 || zone.unlock.requiredRegion != nil || zone.unlock.requiresChampion {
+            guard zone.unlock.requiredRegion.map(reachable.contains) ?? true else { continue }
             expectTrue(texto.contains(zone.name), "la zona \(zone.name) no se anuncia")
         }
         // Y todo legendario que no dependa de la Pokédex.

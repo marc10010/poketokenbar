@@ -12,6 +12,7 @@ enum RegionTransferTests: TestSuite {
         ("el Alto Mando se puede ganar sin el requisito", testLeagueIsPlayableWithoutTheGate),
         ("a quien ya la tenía abierta no se le cierra", testGrandfatheredSavesKeepKanto),
         ("las zonas salen en orden de desbloqueo", testZonesAreOrderedByUnlock),
+        ("Hoenn va detrás sin mover las zonas de antes", testHoennGoesAfterWithoutMovingTheRest),
         ("con tres regiones, el barco a la tercera cuenta la segunda", testThirdRegionCountsTheSecond),
     ]
 
@@ -177,9 +178,22 @@ enum RegionTransferTests: TestSuite {
         let keys = order.map { ($0.unlock.unlockOrder.0, $0.unlock.unlockOrder.1) }
         expectTrue(
             zip(keys, keys.dropFirst()).allSatisfy { $0 <= $1 },
-            "primero Johto por medallas, luego Kanto, y al final las de Campeón: \(keys)"
+            "región a región, y en cada una por medallas: \(keys)"
         )
         expectEqual(order.first?.unlock.requiredMedals, 0)
-        expectTrue(order.last?.unlock.requiresChampion == true)
+    }
+
+    /// Hoenn se pone detrás sin mover nada: las zonas de Kanto y Johto, las de
+    /// Campeón incluidas, conservan su profundidad y con ella su vida.
+    static func testHoennGoesAfterWithoutMovingTheRest() {
+        let catalog = ZoneCatalog.shared
+        let order = catalog.inUnlockOrder
+        let firstHoenn = order.firstIndex { $0.region == "hoenn" } ?? order.count
+        expectEqual(firstHoenn, 32, "Kanto y Johto ocupan las 32 primeras")
+        expectTrue(order[firstHoenn...].allSatisfy { $0.region == "hoenn" }, "y detrás no se cuela nada de antes")
+        expectEqual(order.filter(\.unlock.requiresChampion).map { catalog.depth(of: $0) }, [31, 32], "las de Campeón cierran Johto")
+        if firstHoenn < order.count {
+            expectEqual(catalog.hp(of: order[firstHoenn]), 381_401, "la primera de Hoenn, como en el spec")
+        }
     }
 }
