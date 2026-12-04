@@ -1,6 +1,7 @@
 # Spec: Hoenn, la tercera región
 
-Estado: **propuesta**. Desarrolla la fase 4 de
+Estado: **aprobada** con todas las propuestas de la sección 4 tal como están
+escritas (H1–H10). Desarrolla la fase 4 de
 [spec-ramas-y-cola](spec-ramas-y-cola.md) (sección 2, decisiones H1–H4), que
 ponía como condición tener Kanto y Johto terminadas. Lo están: las dos ligas
 ganadas, 16 medallas y 214/251 registradas. Lo que queda son 12 salvajes, 19
