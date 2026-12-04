@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-// Genera Sources/PokeTokenBarCore/Resources/pokedex.json desde PokeAPI (Gen 1 + 2, #1-#251).
+// Genera Sources/PokeTokenBarCore/Resources/pokedex.json desde PokeAPI (Gen 1 a 3, #1-#386).
 // Los hechos (nombre, tipos, cadena evolutiva, legendario) vienen de la API.
 // La rareza se DERIVA con una regla explicita (ver tierFor) para que sea reproducible.
 
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 
-const MAX_DEX = 251;
+const MAX_DEX = 386;
 const API = "https://pokeapi.co/api/v2";
 const OUT = resolve(import.meta.dirname, "../Sources/PokeTokenBarCore/Resources/pokedex.json");
 
@@ -113,6 +113,10 @@ function tierFor(sp) {
   return "common";
 }
 
+// "generation-iii" -> 3: la API la da en romanos.
+const ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9 };
+const generationOf = (sp) => ROMAN[sp.generation.name.replace("generation-", "")];
+
 const titleCase = (s) => s.split("-").map((p) => p.charAt(0).toUpperCase() + p.slice(1)).join("-");
 
 const entries = ids.map((id, i) => {
@@ -125,7 +129,7 @@ const entries = ids.map((id, i) => {
     name: en?.name ?? titleCase(sp.name),
     localizedName: es?.name ?? en?.name ?? titleCase(sp.name),
     slug: sp.name,
-    generation: id <= 151 ? 1 : 2,
+    generation: generationOf(sp),
     types: mon.types.sort((a, b) => a.slot - b.slot).map((t) => t.type.name),
     baseStatTotal: bstOf.get(id),
     captureRate: sp.capture_rate,
@@ -134,7 +138,7 @@ const entries = ids.map((id, i) => {
     baseFormID: baseOf.get(id),
     evolvesInto: evolvesInto.get(id) ?? [],
     isLegendary: Boolean(sp.is_legendary || sp.is_mythical),
-    isStarter: [1, 4, 7, 152, 155, 158].includes(baseOf.get(id)),
+    isStarter: [1, 4, 7, 152, 155, 158, 252, 255, 258].includes(baseOf.get(id)),
   };
 });
 

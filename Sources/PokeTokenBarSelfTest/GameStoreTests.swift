@@ -23,6 +23,7 @@ enum GameStoreTests: TestSuite {
         ("solo el equipado evoluciona", testOnlyTheActiveCompanionShowsEvolved),
         ("la evolución se queda al cambiar de compañero", testEvolutionSticksAfterSwitchingCompanion),
         ("la migración acredita al equipado", testMigrationCreditsTheEquippedCompanion),
+        ("las victorias contra Marill y Wobbuffet pasan a sus nuevas bases", testMigrationRebasesFamilyDefeats),
         ("el multiplicador de tipos escala el daño real", testTypeMultiplierScalesDamage),
         ("la colección suma daño solo a los salvajes", testCollectionBonus),
         ("la etapa del compañero suma también contra salvajes", testStageCountsAgainstWildsToo),
@@ -393,6 +394,23 @@ enum GameStoreTests: TestSuite {
         expectEqual(pineco.displayForm.id, 204, "el Pineco vuelve a ser Pineco, no Forretress")
     }
 
+    static func testMigrationRebasesFamilyDefeats() throws {
+        let url = temporaryStateURL()
+        let v8 = """
+        {
+          "schemaVersion": 8,
+          "familyDefeats": { "183": 6, "202": 1, "19": 4 },
+          "processedEventIDs": []
+        }
+        """
+        try Data(v8.utf8).write(to: url)
+        let store = GameStore(file: StateFileStore(url: url), rng: SeededRandomProvider(seed: 1))
+
+        expectEqual(store.state.schemaVersion, GameState.currentSchemaVersion)
+        expectEqual(store.state.familyDefeats, [298: 6, 360: 1, 19: 4], "Azurill y Wynaut heredan las victorias")
+        expectEqual(store.timesDefeated(familyOf: 184), 6, "y Azumarill las sigue viendo")
+    }
+
     /// El ledger cuenta tokens reales; el HP baja escalado por tipos. Son dos
     /// magnitudes distintas y no deben confundirse.
     static func testTypeMultiplierScalesDamage() throws {
@@ -541,7 +559,7 @@ enum GameStoreTests: TestSuite {
         // Acotado: ni con más entradas que especies pasa del techo.
         for id in 131...251 { store.debugCapture(speciesID: id) }
         expectTrue(store.collectionBonus <= store.collectionBonusMax)
-        expectEqual(store.collectionBonusMax, GameRules.collectionBonusCap, accuracy: 0.0001, "con 251 el techo sigue en +3")
+        expectEqual(store.collectionBonusMax, 386 * GameRules.collectionBonusCap / 251, accuracy: 0.0001, "el techo crece con la Pokédex")
 
         // Contra un salvaje, el daño incluye el bonus...
         store.debugSetEncounter(WildEncounter(speciesID: 19, isShiny: false, rarity: .common, maxHP: 500_000))

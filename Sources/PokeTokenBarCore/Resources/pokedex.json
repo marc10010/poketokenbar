@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-09-08T18:01:07.350Z",
+ "generatedAt": "2026-12-04T09:34:58.830Z",
  "source": "https://pokeapi.co/api/v2 (CC-BY / dominio publico para datos de juego)",
  "pokemon": [
   {
@@ -3567,8 +3567,8 @@
    "baseStatTotal": 250,
    "captureRate": 190,
    "rarity": "common",
-   "stage": 0,
-   "baseFormID": 183,
+   "stage": 1,
+   "baseFormID": 298,
    "evolvesInto": [
     184
    ],
@@ -3588,8 +3588,8 @@
    "baseStatTotal": 420,
    "captureRate": 75,
    "rarity": "uncommon",
-   "stage": 1,
-   "baseFormID": 183,
+   "stage": 2,
+   "baseFormID": 298,
    "evolvesInto": [],
    "isLegendary": false,
    "isStarter": false
@@ -3928,8 +3928,8 @@
    "baseStatTotal": 405,
    "captureRate": 45,
    "rarity": "uncommon",
-   "stage": 0,
-   "baseFormID": 202,
+   "stage": 1,
+   "baseFormID": 360,
    "evolvesInto": [],
    "isLegendary": false,
    "isStarter": false
@@ -4868,6 +4868,2623 @@
    "rarity": "legendary",
    "stage": 0,
    "baseFormID": 251,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 252,
+   "name": "Treecko",
+   "localizedName": "Treecko",
+   "slug": "treecko",
+   "generation": 3,
+   "types": [
+    "grass"
+   ],
+   "baseStatTotal": 310,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 0,
+   "baseFormID": 252,
+   "evolvesInto": [
+    253
+   ],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 253,
+   "name": "Grovyle",
+   "localizedName": "Grovyle",
+   "slug": "grovyle",
+   "generation": 3,
+   "types": [
+    "grass"
+   ],
+   "baseStatTotal": 405,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 1,
+   "baseFormID": 252,
+   "evolvesInto": [
+    254
+   ],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 254,
+   "name": "Sceptile",
+   "localizedName": "Sceptile",
+   "slug": "sceptile",
+   "generation": 3,
+   "types": [
+    "grass"
+   ],
+   "baseStatTotal": 530,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 252,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 255,
+   "name": "Torchic",
+   "localizedName": "Torchic",
+   "slug": "torchic",
+   "generation": 3,
+   "types": [
+    "fire"
+   ],
+   "baseStatTotal": 310,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 0,
+   "baseFormID": 255,
+   "evolvesInto": [
+    256
+   ],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 256,
+   "name": "Combusken",
+   "localizedName": "Combusken",
+   "slug": "combusken",
+   "generation": 3,
+   "types": [
+    "fire",
+    "fighting"
+   ],
+   "baseStatTotal": 405,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 1,
+   "baseFormID": 255,
+   "evolvesInto": [
+    257
+   ],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 257,
+   "name": "Blaziken",
+   "localizedName": "Blaziken",
+   "slug": "blaziken",
+   "generation": 3,
+   "types": [
+    "fire",
+    "fighting"
+   ],
+   "baseStatTotal": 530,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 255,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 258,
+   "name": "Mudkip",
+   "localizedName": "Mudkip",
+   "slug": "mudkip",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 310,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 0,
+   "baseFormID": 258,
+   "evolvesInto": [
+    259
+   ],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 259,
+   "name": "Marshtomp",
+   "localizedName": "Marshtomp",
+   "slug": "marshtomp",
+   "generation": 3,
+   "types": [
+    "water",
+    "ground"
+   ],
+   "baseStatTotal": 405,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 1,
+   "baseFormID": 258,
+   "evolvesInto": [
+    260
+   ],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 260,
+   "name": "Swampert",
+   "localizedName": "Swampert",
+   "slug": "swampert",
+   "generation": 3,
+   "types": [
+    "water",
+    "ground"
+   ],
+   "baseStatTotal": 535,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 258,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": true
+  },
+  {
+   "id": 261,
+   "name": "Poochyena",
+   "localizedName": "Poochyena",
+   "slug": "poochyena",
+   "generation": 3,
+   "types": [
+    "dark"
+   ],
+   "baseStatTotal": 220,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 261,
+   "evolvesInto": [
+    262
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 262,
+   "name": "Mightyena",
+   "localizedName": "Mightyena",
+   "slug": "mightyena",
+   "generation": 3,
+   "types": [
+    "dark"
+   ],
+   "baseStatTotal": 420,
+   "captureRate": 127,
+   "rarity": "common",
+   "stage": 1,
+   "baseFormID": 261,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 263,
+   "name": "Zigzagoon",
+   "localizedName": "Zigzagoon",
+   "slug": "zigzagoon",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 240,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 263,
+   "evolvesInto": [
+    264
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 264,
+   "name": "Linoone",
+   "localizedName": "Linoone",
+   "slug": "linoone",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 420,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 263,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 265,
+   "name": "Wurmple",
+   "localizedName": "Wurmple",
+   "slug": "wurmple",
+   "generation": 3,
+   "types": [
+    "bug"
+   ],
+   "baseStatTotal": 195,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 265,
+   "evolvesInto": [
+    266,
+    268
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 266,
+   "name": "Silcoon",
+   "localizedName": "Silcoon",
+   "slug": "silcoon",
+   "generation": 3,
+   "types": [
+    "bug"
+   ],
+   "baseStatTotal": 205,
+   "captureRate": 120,
+   "rarity": "common",
+   "stage": 1,
+   "baseFormID": 265,
+   "evolvesInto": [
+    267
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 267,
+   "name": "Beautifly",
+   "localizedName": "Beautifly",
+   "slug": "beautifly",
+   "generation": 3,
+   "types": [
+    "bug",
+    "flying"
+   ],
+   "baseStatTotal": 395,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 2,
+   "baseFormID": 265,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 268,
+   "name": "Cascoon",
+   "localizedName": "Cascoon",
+   "slug": "cascoon",
+   "generation": 3,
+   "types": [
+    "bug"
+   ],
+   "baseStatTotal": 205,
+   "captureRate": 120,
+   "rarity": "common",
+   "stage": 1,
+   "baseFormID": 265,
+   "evolvesInto": [
+    269
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 269,
+   "name": "Dustox",
+   "localizedName": "Dustox",
+   "slug": "dustox",
+   "generation": 3,
+   "types": [
+    "bug",
+    "poison"
+   ],
+   "baseStatTotal": 385,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 2,
+   "baseFormID": 265,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 270,
+   "name": "Lotad",
+   "localizedName": "Lotad",
+   "slug": "lotad",
+   "generation": 3,
+   "types": [
+    "water",
+    "grass"
+   ],
+   "baseStatTotal": 220,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 270,
+   "evolvesInto": [
+    271
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 271,
+   "name": "Lombre",
+   "localizedName": "Lombre",
+   "slug": "lombre",
+   "generation": 3,
+   "types": [
+    "water",
+    "grass"
+   ],
+   "baseStatTotal": 340,
+   "captureRate": 120,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 270,
+   "evolvesInto": [
+    272
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 272,
+   "name": "Ludicolo",
+   "localizedName": "Ludicolo",
+   "slug": "ludicolo",
+   "generation": 3,
+   "types": [
+    "water",
+    "grass"
+   ],
+   "baseStatTotal": 480,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 2,
+   "baseFormID": 270,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 273,
+   "name": "Seedot",
+   "localizedName": "Seedot",
+   "slug": "seedot",
+   "generation": 3,
+   "types": [
+    "grass"
+   ],
+   "baseStatTotal": 220,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 273,
+   "evolvesInto": [
+    274
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 274,
+   "name": "Nuzleaf",
+   "localizedName": "Nuzleaf",
+   "slug": "nuzleaf",
+   "generation": 3,
+   "types": [
+    "grass",
+    "dark"
+   ],
+   "baseStatTotal": 340,
+   "captureRate": 120,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 273,
+   "evolvesInto": [
+    275
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 275,
+   "name": "Shiftry",
+   "localizedName": "Shiftry",
+   "slug": "shiftry",
+   "generation": 3,
+   "types": [
+    "grass",
+    "dark"
+   ],
+   "baseStatTotal": 480,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 2,
+   "baseFormID": 273,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 276,
+   "name": "Taillow",
+   "localizedName": "Taillow",
+   "slug": "taillow",
+   "generation": 3,
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "baseStatTotal": 270,
+   "captureRate": 200,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 276,
+   "evolvesInto": [
+    277
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 277,
+   "name": "Swellow",
+   "localizedName": "Swellow",
+   "slug": "swellow",
+   "generation": 3,
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "baseStatTotal": 455,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 276,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 278,
+   "name": "Wingull",
+   "localizedName": "Wingull",
+   "slug": "wingull",
+   "generation": 3,
+   "types": [
+    "water",
+    "flying"
+   ],
+   "baseStatTotal": 270,
+   "captureRate": 190,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 278,
+   "evolvesInto": [
+    279
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 279,
+   "name": "Pelipper",
+   "localizedName": "Pelipper",
+   "slug": "pelipper",
+   "generation": 3,
+   "types": [
+    "water",
+    "flying"
+   ],
+   "baseStatTotal": 440,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 278,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 280,
+   "name": "Ralts",
+   "localizedName": "Ralts",
+   "slug": "ralts",
+   "generation": 3,
+   "types": [
+    "psychic",
+    "fairy"
+   ],
+   "baseStatTotal": 198,
+   "captureRate": 235,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 280,
+   "evolvesInto": [
+    281
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 281,
+   "name": "Kirlia",
+   "localizedName": "Kirlia",
+   "slug": "kirlia",
+   "generation": 3,
+   "types": [
+    "psychic",
+    "fairy"
+   ],
+   "baseStatTotal": 278,
+   "captureRate": 120,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 280,
+   "evolvesInto": [
+    282
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 282,
+   "name": "Gardevoir",
+   "localizedName": "Gardevoir",
+   "slug": "gardevoir",
+   "generation": 3,
+   "types": [
+    "psychic",
+    "fairy"
+   ],
+   "baseStatTotal": 518,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 2,
+   "baseFormID": 280,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 283,
+   "name": "Surskit",
+   "localizedName": "Surskit",
+   "slug": "surskit",
+   "generation": 3,
+   "types": [
+    "bug",
+    "water"
+   ],
+   "baseStatTotal": 269,
+   "captureRate": 200,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 283,
+   "evolvesInto": [
+    284
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 284,
+   "name": "Masquerain",
+   "localizedName": "Masquerain",
+   "slug": "masquerain",
+   "generation": 3,
+   "types": [
+    "bug",
+    "flying"
+   ],
+   "baseStatTotal": 454,
+   "captureRate": 75,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 283,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 285,
+   "name": "Shroomish",
+   "localizedName": "Shroomish",
+   "slug": "shroomish",
+   "generation": 3,
+   "types": [
+    "grass"
+   ],
+   "baseStatTotal": 295,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 285,
+   "evolvesInto": [
+    286
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 286,
+   "name": "Breloom",
+   "localizedName": "Breloom",
+   "slug": "breloom",
+   "generation": 3,
+   "types": [
+    "grass",
+    "fighting"
+   ],
+   "baseStatTotal": 460,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 285,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 287,
+   "name": "Slakoth",
+   "localizedName": "Slakoth",
+   "slug": "slakoth",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 280,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 287,
+   "evolvesInto": [
+    288
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 288,
+   "name": "Vigoroth",
+   "localizedName": "Vigoroth",
+   "slug": "vigoroth",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 440,
+   "captureRate": 120,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 287,
+   "evolvesInto": [
+    289
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 289,
+   "name": "Slaking",
+   "localizedName": "Slaking",
+   "slug": "slaking",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 670,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 287,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 290,
+   "name": "Nincada",
+   "localizedName": "Nincada",
+   "slug": "nincada",
+   "generation": 3,
+   "types": [
+    "bug",
+    "ground"
+   ],
+   "baseStatTotal": 266,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 290,
+   "evolvesInto": [
+    291,
+    292
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 291,
+   "name": "Ninjask",
+   "localizedName": "Ninjask",
+   "slug": "ninjask",
+   "generation": 3,
+   "types": [
+    "bug",
+    "flying"
+   ],
+   "baseStatTotal": 456,
+   "captureRate": 120,
+   "rarity": "common",
+   "stage": 1,
+   "baseFormID": 290,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 292,
+   "name": "Shedinja",
+   "localizedName": "Shedinja",
+   "slug": "shedinja",
+   "generation": 3,
+   "types": [
+    "bug",
+    "ghost"
+   ],
+   "baseStatTotal": 236,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 290,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 293,
+   "name": "Whismur",
+   "localizedName": "Whismur",
+   "slug": "whismur",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 240,
+   "captureRate": 190,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 293,
+   "evolvesInto": [
+    294
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 294,
+   "name": "Loudred",
+   "localizedName": "Loudred",
+   "slug": "loudred",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 360,
+   "captureRate": 120,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 293,
+   "evolvesInto": [
+    295
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 295,
+   "name": "Exploud",
+   "localizedName": "Exploud",
+   "slug": "exploud",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 490,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 2,
+   "baseFormID": 293,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 296,
+   "name": "Makuhita",
+   "localizedName": "Makuhita",
+   "slug": "makuhita",
+   "generation": 3,
+   "types": [
+    "fighting"
+   ],
+   "baseStatTotal": 237,
+   "captureRate": 180,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 296,
+   "evolvesInto": [
+    297
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 297,
+   "name": "Hariyama",
+   "localizedName": "Hariyama",
+   "slug": "hariyama",
+   "generation": 3,
+   "types": [
+    "fighting"
+   ],
+   "baseStatTotal": 474,
+   "captureRate": 200,
+   "rarity": "common",
+   "stage": 1,
+   "baseFormID": 296,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 298,
+   "name": "Azurill",
+   "localizedName": "Azurill",
+   "slug": "azurill",
+   "generation": 3,
+   "types": [
+    "normal",
+    "fairy"
+   ],
+   "baseStatTotal": 190,
+   "captureRate": 150,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 298,
+   "evolvesInto": [
+    183
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 299,
+   "name": "Nosepass",
+   "localizedName": "Nosepass",
+   "slug": "nosepass",
+   "generation": 3,
+   "types": [
+    "rock"
+   ],
+   "baseStatTotal": 375,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 299,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 300,
+   "name": "Skitty",
+   "localizedName": "Skitty",
+   "slug": "skitty",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 260,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 300,
+   "evolvesInto": [
+    301
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 301,
+   "name": "Delcatty",
+   "localizedName": "Delcatty",
+   "slug": "delcatty",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 400,
+   "captureRate": 60,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 300,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 302,
+   "name": "Sableye",
+   "localizedName": "Sableye",
+   "slug": "sableye",
+   "generation": 3,
+   "types": [
+    "dark",
+    "ghost"
+   ],
+   "baseStatTotal": 380,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 302,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 303,
+   "name": "Mawile",
+   "localizedName": "Mawile",
+   "slug": "mawile",
+   "generation": 3,
+   "types": [
+    "steel",
+    "fairy"
+   ],
+   "baseStatTotal": 380,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 303,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 304,
+   "name": "Aron",
+   "localizedName": "Aron",
+   "slug": "aron",
+   "generation": 3,
+   "types": [
+    "steel",
+    "rock"
+   ],
+   "baseStatTotal": 330,
+   "captureRate": 180,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 304,
+   "evolvesInto": [
+    305
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 305,
+   "name": "Lairon",
+   "localizedName": "Lairon",
+   "slug": "lairon",
+   "generation": 3,
+   "types": [
+    "steel",
+    "rock"
+   ],
+   "baseStatTotal": 430,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 304,
+   "evolvesInto": [
+    306
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 306,
+   "name": "Aggron",
+   "localizedName": "Aggron",
+   "slug": "aggron",
+   "generation": 3,
+   "types": [
+    "steel",
+    "rock"
+   ],
+   "baseStatTotal": 530,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 304,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 307,
+   "name": "Meditite",
+   "localizedName": "Meditite",
+   "slug": "meditite",
+   "generation": 3,
+   "types": [
+    "fighting",
+    "psychic"
+   ],
+   "baseStatTotal": 280,
+   "captureRate": 180,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 307,
+   "evolvesInto": [
+    308
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 308,
+   "name": "Medicham",
+   "localizedName": "Medicham",
+   "slug": "medicham",
+   "generation": 3,
+   "types": [
+    "fighting",
+    "psychic"
+   ],
+   "baseStatTotal": 410,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 307,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 309,
+   "name": "Electrike",
+   "localizedName": "Electrike",
+   "slug": "electrike",
+   "generation": 3,
+   "types": [
+    "electric"
+   ],
+   "baseStatTotal": 295,
+   "captureRate": 120,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 309,
+   "evolvesInto": [
+    310
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 310,
+   "name": "Manectric",
+   "localizedName": "Manectric",
+   "slug": "manectric",
+   "generation": 3,
+   "types": [
+    "electric"
+   ],
+   "baseStatTotal": 475,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 309,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 311,
+   "name": "Plusle",
+   "localizedName": "Plusle",
+   "slug": "plusle",
+   "generation": 3,
+   "types": [
+    "electric"
+   ],
+   "baseStatTotal": 405,
+   "captureRate": 200,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 311,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 312,
+   "name": "Minun",
+   "localizedName": "Minun",
+   "slug": "minun",
+   "generation": 3,
+   "types": [
+    "electric"
+   ],
+   "baseStatTotal": 405,
+   "captureRate": 200,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 312,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 313,
+   "name": "Volbeat",
+   "localizedName": "Volbeat",
+   "slug": "volbeat",
+   "generation": 3,
+   "types": [
+    "bug"
+   ],
+   "baseStatTotal": 430,
+   "captureRate": 150,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 313,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 314,
+   "name": "Illumise",
+   "localizedName": "Illumise",
+   "slug": "illumise",
+   "generation": 3,
+   "types": [
+    "bug"
+   ],
+   "baseStatTotal": 430,
+   "captureRate": 150,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 314,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 315,
+   "name": "Roselia",
+   "localizedName": "Roselia",
+   "slug": "roselia",
+   "generation": 3,
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "baseStatTotal": 400,
+   "captureRate": 150,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 315,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 316,
+   "name": "Gulpin",
+   "localizedName": "Gulpin",
+   "slug": "gulpin",
+   "generation": 3,
+   "types": [
+    "poison"
+   ],
+   "baseStatTotal": 302,
+   "captureRate": 225,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 316,
+   "evolvesInto": [
+    317
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 317,
+   "name": "Swalot",
+   "localizedName": "Swalot",
+   "slug": "swalot",
+   "generation": 3,
+   "types": [
+    "poison"
+   ],
+   "baseStatTotal": 467,
+   "captureRate": 75,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 316,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 318,
+   "name": "Carvanha",
+   "localizedName": "Carvanha",
+   "slug": "carvanha",
+   "generation": 3,
+   "types": [
+    "water",
+    "dark"
+   ],
+   "baseStatTotal": 305,
+   "captureRate": 225,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 318,
+   "evolvesInto": [
+    319
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 319,
+   "name": "Sharpedo",
+   "localizedName": "Sharpedo",
+   "slug": "sharpedo",
+   "generation": 3,
+   "types": [
+    "water",
+    "dark"
+   ],
+   "baseStatTotal": 460,
+   "captureRate": 60,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 318,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 320,
+   "name": "Wailmer",
+   "localizedName": "Wailmer",
+   "slug": "wailmer",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 400,
+   "captureRate": 125,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 320,
+   "evolvesInto": [
+    321
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 321,
+   "name": "Wailord",
+   "localizedName": "Wailord",
+   "slug": "wailord",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 500,
+   "captureRate": 60,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 320,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 322,
+   "name": "Numel",
+   "localizedName": "Numel",
+   "slug": "numel",
+   "generation": 3,
+   "types": [
+    "fire",
+    "ground"
+   ],
+   "baseStatTotal": 305,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 322,
+   "evolvesInto": [
+    323
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 323,
+   "name": "Camerupt",
+   "localizedName": "Camerupt",
+   "slug": "camerupt",
+   "generation": 3,
+   "types": [
+    "fire",
+    "ground"
+   ],
+   "baseStatTotal": 460,
+   "captureRate": 150,
+   "rarity": "common",
+   "stage": 1,
+   "baseFormID": 322,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 324,
+   "name": "Torkoal",
+   "localizedName": "Torkoal",
+   "slug": "torkoal",
+   "generation": 3,
+   "types": [
+    "fire"
+   ],
+   "baseStatTotal": 470,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 324,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 325,
+   "name": "Spoink",
+   "localizedName": "Spoink",
+   "slug": "spoink",
+   "generation": 3,
+   "types": [
+    "psychic"
+   ],
+   "baseStatTotal": 330,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 325,
+   "evolvesInto": [
+    326
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 326,
+   "name": "Grumpig",
+   "localizedName": "Grumpig",
+   "slug": "grumpig",
+   "generation": 3,
+   "types": [
+    "psychic"
+   ],
+   "baseStatTotal": 470,
+   "captureRate": 60,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 325,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 327,
+   "name": "Spinda",
+   "localizedName": "Spinda",
+   "slug": "spinda",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 360,
+   "captureRate": 255,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 327,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 328,
+   "name": "Trapinch",
+   "localizedName": "Trapinch",
+   "slug": "trapinch",
+   "generation": 3,
+   "types": [
+    "ground"
+   ],
+   "baseStatTotal": 290,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 328,
+   "evolvesInto": [
+    329
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 329,
+   "name": "Vibrava",
+   "localizedName": "Vibrava",
+   "slug": "vibrava",
+   "generation": 3,
+   "types": [
+    "ground",
+    "dragon"
+   ],
+   "baseStatTotal": 340,
+   "captureRate": 120,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 328,
+   "evolvesInto": [
+    330
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 330,
+   "name": "Flygon",
+   "localizedName": "Flygon",
+   "slug": "flygon",
+   "generation": 3,
+   "types": [
+    "ground",
+    "dragon"
+   ],
+   "baseStatTotal": 520,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 2,
+   "baseFormID": 328,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 331,
+   "name": "Cacnea",
+   "localizedName": "Cacnea",
+   "slug": "cacnea",
+   "generation": 3,
+   "types": [
+    "grass"
+   ],
+   "baseStatTotal": 335,
+   "captureRate": 190,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 331,
+   "evolvesInto": [
+    332
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 332,
+   "name": "Cacturne",
+   "localizedName": "Cacturne",
+   "slug": "cacturne",
+   "generation": 3,
+   "types": [
+    "grass",
+    "dark"
+   ],
+   "baseStatTotal": 475,
+   "captureRate": 60,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 331,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 333,
+   "name": "Swablu",
+   "localizedName": "Swablu",
+   "slug": "swablu",
+   "generation": 3,
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "baseStatTotal": 310,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 333,
+   "evolvesInto": [
+    334
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 334,
+   "name": "Altaria",
+   "localizedName": "Altaria",
+   "slug": "altaria",
+   "generation": 3,
+   "types": [
+    "dragon",
+    "flying"
+   ],
+   "baseStatTotal": 490,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 333,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 335,
+   "name": "Zangoose",
+   "localizedName": "Zangoose",
+   "slug": "zangoose",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 458,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 335,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 336,
+   "name": "Seviper",
+   "localizedName": "Seviper",
+   "slug": "seviper",
+   "generation": 3,
+   "types": [
+    "poison"
+   ],
+   "baseStatTotal": 458,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 336,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 337,
+   "name": "Lunatone",
+   "localizedName": "Lunatone",
+   "slug": "lunatone",
+   "generation": 3,
+   "types": [
+    "rock",
+    "psychic"
+   ],
+   "baseStatTotal": 460,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 337,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 338,
+   "name": "Solrock",
+   "localizedName": "Solrock",
+   "slug": "solrock",
+   "generation": 3,
+   "types": [
+    "rock",
+    "psychic"
+   ],
+   "baseStatTotal": 460,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 338,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 339,
+   "name": "Barboach",
+   "localizedName": "Barboach",
+   "slug": "barboach",
+   "generation": 3,
+   "types": [
+    "water",
+    "ground"
+   ],
+   "baseStatTotal": 288,
+   "captureRate": 190,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 339,
+   "evolvesInto": [
+    340
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 340,
+   "name": "Whiscash",
+   "localizedName": "Whiscash",
+   "slug": "whiscash",
+   "generation": 3,
+   "types": [
+    "water",
+    "ground"
+   ],
+   "baseStatTotal": 468,
+   "captureRate": 75,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 339,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 341,
+   "name": "Corphish",
+   "localizedName": "Corphish",
+   "slug": "corphish",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 308,
+   "captureRate": 205,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 341,
+   "evolvesInto": [
+    342
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 342,
+   "name": "Crawdaunt",
+   "localizedName": "Crawdaunt",
+   "slug": "crawdaunt",
+   "generation": 3,
+   "types": [
+    "water",
+    "dark"
+   ],
+   "baseStatTotal": 468,
+   "captureRate": 155,
+   "rarity": "common",
+   "stage": 1,
+   "baseFormID": 341,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 343,
+   "name": "Baltoy",
+   "localizedName": "Baltoy",
+   "slug": "baltoy",
+   "generation": 3,
+   "types": [
+    "ground",
+    "psychic"
+   ],
+   "baseStatTotal": 300,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 343,
+   "evolvesInto": [
+    344
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 344,
+   "name": "Claydol",
+   "localizedName": "Claydol",
+   "slug": "claydol",
+   "generation": 3,
+   "types": [
+    "ground",
+    "psychic"
+   ],
+   "baseStatTotal": 500,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 343,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 345,
+   "name": "Lileep",
+   "localizedName": "Lileep",
+   "slug": "lileep",
+   "generation": 3,
+   "types": [
+    "rock",
+    "grass"
+   ],
+   "baseStatTotal": 355,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 345,
+   "evolvesInto": [
+    346
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 346,
+   "name": "Cradily",
+   "localizedName": "Cradily",
+   "slug": "cradily",
+   "generation": 3,
+   "types": [
+    "rock",
+    "grass"
+   ],
+   "baseStatTotal": 495,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 345,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 347,
+   "name": "Anorith",
+   "localizedName": "Anorith",
+   "slug": "anorith",
+   "generation": 3,
+   "types": [
+    "rock",
+    "bug"
+   ],
+   "baseStatTotal": 355,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 347,
+   "evolvesInto": [
+    348
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 348,
+   "name": "Armaldo",
+   "localizedName": "Armaldo",
+   "slug": "armaldo",
+   "generation": 3,
+   "types": [
+    "rock",
+    "bug"
+   ],
+   "baseStatTotal": 495,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 347,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 349,
+   "name": "Feebas",
+   "localizedName": "Feebas",
+   "slug": "feebas",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 200,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 349,
+   "evolvesInto": [
+    350
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 350,
+   "name": "Milotic",
+   "localizedName": "Milotic",
+   "slug": "milotic",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 540,
+   "captureRate": 60,
+   "rarity": "rare",
+   "stage": 1,
+   "baseFormID": 349,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 351,
+   "name": "Castform",
+   "localizedName": "Castform",
+   "slug": "castform",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 420,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 351,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 352,
+   "name": "Kecleon",
+   "localizedName": "Kecleon",
+   "slug": "kecleon",
+   "generation": 3,
+   "types": [
+    "normal"
+   ],
+   "baseStatTotal": 440,
+   "captureRate": 200,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 352,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 353,
+   "name": "Shuppet",
+   "localizedName": "Shuppet",
+   "slug": "shuppet",
+   "generation": 3,
+   "types": [
+    "ghost"
+   ],
+   "baseStatTotal": 295,
+   "captureRate": 225,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 353,
+   "evolvesInto": [
+    354
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 354,
+   "name": "Banette",
+   "localizedName": "Banette",
+   "slug": "banette",
+   "generation": 3,
+   "types": [
+    "ghost"
+   ],
+   "baseStatTotal": 455,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 353,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 355,
+   "name": "Duskull",
+   "localizedName": "Duskull",
+   "slug": "duskull",
+   "generation": 3,
+   "types": [
+    "ghost"
+   ],
+   "baseStatTotal": 295,
+   "captureRate": 190,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 355,
+   "evolvesInto": [
+    356
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 356,
+   "name": "Dusclops",
+   "localizedName": "Dusclops",
+   "slug": "dusclops",
+   "generation": 3,
+   "types": [
+    "ghost"
+   ],
+   "baseStatTotal": 455,
+   "captureRate": 90,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 355,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 357,
+   "name": "Tropius",
+   "localizedName": "Tropius",
+   "slug": "tropius",
+   "generation": 3,
+   "types": [
+    "grass",
+    "flying"
+   ],
+   "baseStatTotal": 460,
+   "captureRate": 200,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 357,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 358,
+   "name": "Chimecho",
+   "localizedName": "Chimecho",
+   "slug": "chimecho",
+   "generation": 3,
+   "types": [
+    "psychic"
+   ],
+   "baseStatTotal": 455,
+   "captureRate": 45,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 358,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 359,
+   "name": "Absol",
+   "localizedName": "Absol",
+   "slug": "absol",
+   "generation": 3,
+   "types": [
+    "dark"
+   ],
+   "baseStatTotal": 465,
+   "captureRate": 30,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 359,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 360,
+   "name": "Wynaut",
+   "localizedName": "Wynaut",
+   "slug": "wynaut",
+   "generation": 3,
+   "types": [
+    "psychic"
+   ],
+   "baseStatTotal": 260,
+   "captureRate": 125,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 360,
+   "evolvesInto": [
+    202
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 361,
+   "name": "Snorunt",
+   "localizedName": "Snorunt",
+   "slug": "snorunt",
+   "generation": 3,
+   "types": [
+    "ice"
+   ],
+   "baseStatTotal": 300,
+   "captureRate": 190,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 361,
+   "evolvesInto": [
+    362
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 362,
+   "name": "Glalie",
+   "localizedName": "Glalie",
+   "slug": "glalie",
+   "generation": 3,
+   "types": [
+    "ice"
+   ],
+   "baseStatTotal": 480,
+   "captureRate": 75,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 361,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 363,
+   "name": "Spheal",
+   "localizedName": "Spheal",
+   "slug": "spheal",
+   "generation": 3,
+   "types": [
+    "ice",
+    "water"
+   ],
+   "baseStatTotal": 290,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 363,
+   "evolvesInto": [
+    364
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 364,
+   "name": "Sealeo",
+   "localizedName": "Sealeo",
+   "slug": "sealeo",
+   "generation": 3,
+   "types": [
+    "ice",
+    "water"
+   ],
+   "baseStatTotal": 410,
+   "captureRate": 120,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 363,
+   "evolvesInto": [
+    365
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 365,
+   "name": "Walrein",
+   "localizedName": "Walrein",
+   "slug": "walrein",
+   "generation": 3,
+   "types": [
+    "ice",
+    "water"
+   ],
+   "baseStatTotal": 530,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 363,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 366,
+   "name": "Clamperl",
+   "localizedName": "Clamperl",
+   "slug": "clamperl",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 345,
+   "captureRate": 255,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 366,
+   "evolvesInto": [
+    367,
+    368
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 367,
+   "name": "Huntail",
+   "localizedName": "Huntail",
+   "slug": "huntail",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 485,
+   "captureRate": 60,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 366,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 368,
+   "name": "Gorebyss",
+   "localizedName": "Gorebyss",
+   "slug": "gorebyss",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 485,
+   "captureRate": 60,
+   "rarity": "uncommon",
+   "stage": 1,
+   "baseFormID": 366,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 369,
+   "name": "Relicanth",
+   "localizedName": "Relicanth",
+   "slug": "relicanth",
+   "generation": 3,
+   "types": [
+    "water",
+    "rock"
+   ],
+   "baseStatTotal": 485,
+   "captureRate": 25,
+   "rarity": "uncommon",
+   "stage": 0,
+   "baseFormID": 369,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 370,
+   "name": "Luvdisc",
+   "localizedName": "Luvdisc",
+   "slug": "luvdisc",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 330,
+   "captureRate": 225,
+   "rarity": "common",
+   "stage": 0,
+   "baseFormID": 370,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 371,
+   "name": "Bagon",
+   "localizedName": "Bagon",
+   "slug": "bagon",
+   "generation": 3,
+   "types": [
+    "dragon"
+   ],
+   "baseStatTotal": 300,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 0,
+   "baseFormID": 371,
+   "evolvesInto": [
+    372
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 372,
+   "name": "Shelgon",
+   "localizedName": "Shelgon",
+   "slug": "shelgon",
+   "generation": 3,
+   "types": [
+    "dragon"
+   ],
+   "baseStatTotal": 420,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 1,
+   "baseFormID": 371,
+   "evolvesInto": [
+    373
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 373,
+   "name": "Salamence",
+   "localizedName": "Salamence",
+   "slug": "salamence",
+   "generation": 3,
+   "types": [
+    "dragon",
+    "flying"
+   ],
+   "baseStatTotal": 600,
+   "captureRate": 45,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 371,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 374,
+   "name": "Beldum",
+   "localizedName": "Beldum",
+   "slug": "beldum",
+   "generation": 3,
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "baseStatTotal": 300,
+   "captureRate": 3,
+   "rarity": "rare",
+   "stage": 0,
+   "baseFormID": 374,
+   "evolvesInto": [
+    375
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 375,
+   "name": "Metang",
+   "localizedName": "Metang",
+   "slug": "metang",
+   "generation": 3,
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "baseStatTotal": 420,
+   "captureRate": 3,
+   "rarity": "rare",
+   "stage": 1,
+   "baseFormID": 374,
+   "evolvesInto": [
+    376
+   ],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 376,
+   "name": "Metagross",
+   "localizedName": "Metagross",
+   "slug": "metagross",
+   "generation": 3,
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "baseStatTotal": 600,
+   "captureRate": 3,
+   "rarity": "rare",
+   "stage": 2,
+   "baseFormID": 374,
+   "evolvesInto": [],
+   "isLegendary": false,
+   "isStarter": false
+  },
+  {
+   "id": 377,
+   "name": "Regirock",
+   "localizedName": "Regirock",
+   "slug": "regirock",
+   "generation": 3,
+   "types": [
+    "rock"
+   ],
+   "baseStatTotal": 580,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 377,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 378,
+   "name": "Regice",
+   "localizedName": "Regice",
+   "slug": "regice",
+   "generation": 3,
+   "types": [
+    "ice"
+   ],
+   "baseStatTotal": 580,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 378,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 379,
+   "name": "Registeel",
+   "localizedName": "Registeel",
+   "slug": "registeel",
+   "generation": 3,
+   "types": [
+    "steel"
+   ],
+   "baseStatTotal": 580,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 379,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 380,
+   "name": "Latias",
+   "localizedName": "Latias",
+   "slug": "latias",
+   "generation": 3,
+   "types": [
+    "dragon",
+    "psychic"
+   ],
+   "baseStatTotal": 600,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 380,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 381,
+   "name": "Latios",
+   "localizedName": "Latios",
+   "slug": "latios",
+   "generation": 3,
+   "types": [
+    "dragon",
+    "psychic"
+   ],
+   "baseStatTotal": 600,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 381,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 382,
+   "name": "Kyogre",
+   "localizedName": "Kyogre",
+   "slug": "kyogre",
+   "generation": 3,
+   "types": [
+    "water"
+   ],
+   "baseStatTotal": 670,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 382,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 383,
+   "name": "Groudon",
+   "localizedName": "Groudon",
+   "slug": "groudon",
+   "generation": 3,
+   "types": [
+    "ground"
+   ],
+   "baseStatTotal": 670,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 383,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 384,
+   "name": "Rayquaza",
+   "localizedName": "Rayquaza",
+   "slug": "rayquaza",
+   "generation": 3,
+   "types": [
+    "dragon",
+    "flying"
+   ],
+   "baseStatTotal": 680,
+   "captureRate": 45,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 384,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 385,
+   "name": "Jirachi",
+   "localizedName": "Jirachi",
+   "slug": "jirachi",
+   "generation": 3,
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "baseStatTotal": 600,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 385,
+   "evolvesInto": [],
+   "isLegendary": true,
+   "isStarter": false
+  },
+  {
+   "id": 386,
+   "name": "Deoxys",
+   "localizedName": "Deoxys",
+   "slug": "deoxys",
+   "generation": 3,
+   "types": [
+    "psychic"
+   ],
+   "baseStatTotal": 600,
+   "captureRate": 3,
+   "rarity": "legendary",
+   "stage": 0,
+   "baseFormID": 386,
    "evolvesInto": [],
    "isLegendary": true,
    "isStarter": false

@@ -55,7 +55,9 @@ enum MilestoneTests: TestSuite {
     }
 
     static func testCatalogCoversEveryLegendary() {
-        let legendarios = Set(dex.all.filter(\.isLegendary).map(\.id))
+        // Solo los de regiones con gimnasios: los de Hoenn llegan con su contenido.
+        let regiones = Set(GymCatalog.shared.regions)
+        let legendarios = Set(dex.all.filter { $0.isLegendary && regiones.contains($0.homeRegion.lowercased()) }.map(\.id))
         let conHito = Set(catalog.all.map(\.speciesID))
         expectEqual(conHito, legendarios, "sin hito: \(legendarios.subtracting(conHito).sorted())")
         expectEqual(catalog.all.count, 11)

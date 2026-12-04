@@ -90,8 +90,20 @@ public struct StateFileStore {
                 state.grandfatheredRegions.insert(region)
             }
         }
+        // v8 → v9: Azurill y Wynaut pasan a ser la base de Marill y Wobbuffet.
+        // Las victorias se guardan por forma base, así que se mueven a la nueva.
+        if state.schemaVersion < 9 {
+            state.familyDefeats = Self.rebasedDefeats(state.familyDefeats, pokedex: Pokedex.shared)
+        }
         state.schemaVersion = GameState.currentSchemaVersion
         return state
+    }
+
+    static func rebasedDefeats(_ defeats: [Int: Int], pokedex: Pokedex) -> [Int: Int] {
+        defeats.reduce(into: [:]) { result, entry in
+            let base = pokedex[entry.key]?.baseFormID ?? entry.key
+            result[base, default: 0] += entry.value
+        }
     }
 
     /// El camino que la versión anterior habría dibujado: desde la forma
