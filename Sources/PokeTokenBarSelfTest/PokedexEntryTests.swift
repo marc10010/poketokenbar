@@ -61,9 +61,9 @@ enum PokedexEntryTests: TestSuite {
     }
 
     static func testAlternateBranchesAreCounted() {
-        expectEqual(dex.registrableCount + dex.alternateBranchCount, 251)
-        expectEqual(dex.alternateBranchCount, 9, "Eevee (4), Gloom, Poliwhirl, Slowpoke y Tyrogue (2)")
-        expectTrue(dex.registrableCount < 251, "prometer 251 sería mentir")
+        expectEqual(dex.registrableCount + dex.alternateBranchCount, 386)
+        expectEqual(dex.alternateBranchCount, 13, "Eevee (4), Gloom, Poliwhirl, Slowpoke, Tyrogue (2), Wurmple (2), Nincada y Clamperl")
+        expectTrue(dex.registrableCount < 386, "prometer 386 sería mentir")
     }
 
     private static func build(
@@ -81,8 +81,8 @@ enum PokedexEntryTests: TestSuite {
 
     static func testAllEntries() {
         let entries = build()
-        expectEqual(entries.count, 251)
-        expectEqual(entries.map(\.species.id), Array(1...251))
+        expectEqual(entries.count, 386)
+        expectEqual(entries.map(\.species.id), Array(1...386))
     }
 
     static func testEmptyState() {
@@ -127,7 +127,7 @@ enum PokedexEntryTests: TestSuite {
         filter = PokedexFilter()
         filter.onlyMissing = true
         let missing = filter.apply(to: entries)
-        expectEqual(missing.count, 250, "solo el Squirtle está en la caja")
+        expectEqual(missing.count, 385, "solo el Squirtle está en la caja")
         expectFalse(missing.contains { $0.species.id == 7 })
 
         filter = PokedexFilter()

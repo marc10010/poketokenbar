@@ -204,8 +204,8 @@ enum BranchTests: TestSuite {
                 return (species, target)
             }
         }
-        expectEqual(crossing.count, 19, "evoluciones que cruzan de región")
-        let intoSecond = crossing.filter { $0.1.homeRegion == "Johto" }
+        expectEqual(crossing.count, 21, "evoluciones que cruzan de región, Azurill y Wynaut incluidas")
+        let intoSecond = crossing.filter { $0.1.homeRegion == "Johto" && $0.0.homeRegion == "Kanto" }
         expectEqual(intoSecond.count, 11, "las que esperan al barco")
         expectEqual(
             Set(intoSecond.map { $0.1.name }),

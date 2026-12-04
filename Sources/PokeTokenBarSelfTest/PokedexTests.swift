@@ -6,7 +6,7 @@ enum PokedexTests: TestSuite {
     static let suiteName = "Pokedex"
 
     static let tests: [(String, () throws -> Void)] = [
-        ("covers generations one and two only", testCoversGenerationsOneAndTwoOnly),
+        ("cubre de la Gen 1 a la 3, #1-#386", testCoversGenerationsOneToThree),
         ("rarity matches spec examples", testRarityMatchesSpecExamples),
         ("starters are rare base forms", testStartersAreRareBaseForms),
         ("evolution chains are linked", testEvolutionChainsAreLinked),
@@ -18,11 +18,13 @@ enum PokedexTests: TestSuite {
 
     private static let dex = Pokedex.shared
 
-    static func testCoversGenerationsOneAndTwoOnly() {
-        expectEqual(dex.all.count, 251)
+    static func testCoversGenerationsOneToThree() {
+        expectEqual(dex.all.count, 386)
         expectEqual(dex.all.first?.id, 1)
-        expectEqual(dex.all.last?.id, 251)
-        expectTrue(dex.all.allSatisfy { (1...251).contains($0.id) })
+        expectEqual(dex.all.last?.id, 386)
+        expectTrue(dex.all.allSatisfy { (1...386).contains($0.id) })
+        expectEqual(dex.generations.map(\.region), ["Kanto", "Johto", "Hoenn"])
+        expectEqual(dex.all.filter { $0.homeRegion == "Hoenn" }.map(\.id), Array(252...386))
     }
 
     static func testRarityMatchesSpecExamples() {
@@ -37,7 +39,7 @@ enum PokedexTests: TestSuite {
     }
 
     static func testStartersAreRareBaseForms() {
-        expectEqual(dex.starters.map(\.id), [1, 4, 7, 152, 155, 158])
+        expectEqual(dex.starters.map(\.id), [1, 4, 7, 152, 155, 158, 252, 255, 258])
         expectTrue(dex.starters.allSatisfy { $0.rarity == .rare && $0.isBaseForm })
     }
 
@@ -51,12 +53,15 @@ enum PokedexTests: TestSuite {
     }
 
     /// El bug que esto fija: las cadenas cuya raíz es una cría de una
-    /// generación posterior (Azurill, Happiny) se descartaban enteras, así que
-    /// Marill no podía evolucionar a Azumarill ni Chansey a Blissey.
+    /// generación posterior (Happiny) se descartaban enteras, así que Chansey
+    /// no podía evolucionar a Blissey. Con Gen 3, Azurill ya está dentro y
+    /// pasa a ser la base de Marill.
     static func testChainsRootedOutsideTheDexStillLink() {
         expectEqual(dex.require(183).evolvesInto, [184], "Marill → Azumarill")
-        expectEqual(dex.require(184).stage, 1)
-        expectEqual(dex.require(184).baseFormID, 183)
+        expectEqual(dex.require(298).evolvesInto, [183], "Azurill → Marill")
+        expectEqual(dex.require(184).stage, 2)
+        expectEqual(dex.require(184).baseFormID, 298)
+        expectEqual(dex.require(202).baseFormID, 360, "Wynaut → Wobbuffet")
         expectEqual(dex.require(113).evolvesInto, [242], "Chansey → Blissey")
         expectEqual(dex.require(242).stage, 1)
         expectEqual(dex.require(242).baseFormID, 113)
