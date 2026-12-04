@@ -333,7 +333,7 @@ enum UISmokeTest {
 
         // La Pokédex completa y la ficha de algo que no tienes.
         store.selectedTab = "pokedex"
-        ok = layout("pokédex (\(store.pokedexCaptured)/251)") && ok
+        ok = layout("pokédex (\(store.pokedexCaptured)/\(store.pokedex.all.count))") && ok
         store.selectedDexSpeciesID = 150
         ok = layout("ficha de un Mewtwo sin ver") && ok
         store.selectedDexSpeciesID = nil

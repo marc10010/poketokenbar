@@ -314,7 +314,7 @@ struct HUDView: View {
         // caja llena eso ni cabe ni se busca. La caja tiene búsqueda, filtros,
         // tramos y teclado; el menú solo tiene que llevar hasta ella.
         if store.boxGroups.count > 1 {
-            Button("Cambiar de compañero en la caja PC (\(store.speciesCaught)/251)…") {
+            Button("Cambiar de compañero en la caja PC (\(store.speciesCaught)/\(store.pokedex.all.count))…") {
                 store.selectedTab = "caja"
                 store.selectedBoxGroupID = store.activeGroupID
                 NotificationCenter.default.post(name: .poketokenbarShowPopover, object: nil)

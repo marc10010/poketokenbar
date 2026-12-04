@@ -533,14 +533,15 @@ enum GameStoreTests: TestSuite {
         let media = store.collectionBonus
         expectEqual(
             media,
-            Double(store.pokedexCaptured) / 251.0 * GameRules.collectionBonusCap,
+            Double(store.pokedexCaptured) * GameRules.collectionBonusPerSpecies,
             accuracy: 0.0001
         )
         expectTrue(media > 0.4, "con media dex el bonus se nota: \(media)")
 
         // Acotado: ni con más entradas que especies pasa del techo.
         for id in 131...251 { store.debugCapture(speciesID: id) }
-        expectTrue(store.collectionBonus <= GameRules.collectionBonusCap)
+        expectTrue(store.collectionBonus <= store.collectionBonusMax)
+        expectEqual(store.collectionBonusMax, GameRules.collectionBonusCap, accuracy: 0.0001, "con 251 el techo sigue en +3")
 
         // Contra un salvaje, el daño incluye el bonus...
         store.debugSetEncounter(WildEncounter(speciesID: 19, isShiny: false, rarity: .common, maxHP: 500_000))

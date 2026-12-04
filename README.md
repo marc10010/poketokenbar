@@ -255,7 +255,8 @@ son Hada aunque en Gen 1 y 2 no existiera ese tipo.
   mejor BST de la familia), no de una lista a mano. La regla está en
   `tools/generate_pokedex.mjs`.
 - **La colección da poder.** Cada hueco de la Pokédex suma daño contra
-  salvajes: `especies / 251 × 3`, hasta `+3,0`. La caja deja de ser decoración y
+  salvajes: cada especie vale siempre `3/251` (+0,012) y el techo crece con la
+  Pokédex (`+3,0` con 251), así que abrir una región nunca lo baja. La caja deja de ser decoración y
   capturar pasa a ser inversión. **Solo cuenta contra salvajes**: si contara
   contra jefes, una Pokédex avanzada anularía su absorción y dejarían de ser un
   problema de cobertura de tipos para ser uno de acumulación.

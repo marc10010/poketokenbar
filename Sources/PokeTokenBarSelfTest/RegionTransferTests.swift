@@ -12,6 +12,7 @@ enum RegionTransferTests: TestSuite {
         ("el Alto Mando se puede ganar sin el requisito", testLeagueIsPlayableWithoutTheGate),
         ("a quien ya la tenía abierta no se le cierra", testGrandfatheredSavesKeepKanto),
         ("las zonas salen en orden de desbloqueo", testZonesAreOrderedByUnlock),
+        ("con tres regiones, el barco a la tercera cuenta la segunda", testThirdRegionCountsTheSecond),
     ]
 
     private static let dex = Pokedex.shared
@@ -21,6 +22,57 @@ enum RegionTransferTests: TestSuite {
             file: StateFileStore(url: TemporaryFiles.uniqueDirectory().appendingPathComponent("state.json")),
             rng: SeededRandomProvider(seed: seed)
         )
+    }
+
+    /// Catálogos con una tercera región de mentira: los 8 gimnasios de Johto
+    /// copiados como "hoenn", Johto abriéndola y el título en una liga nueva.
+    private static func threeRegionStore() throws -> GameStore {
+        func objects<T: Encodable>(_ items: [T]) throws -> [[String: Any]] {
+            try (JSONSerialization.jsonObject(with: JSONEncoder().encode(items)) as? [[String: Any]]) ?? []
+        }
+        var gyms = try objects(GymCatalog.shared.all)
+        for var gym in gyms where gym["region"] as? String == "johto" {
+            gym["id"] = "hoenn-\(gym["id"] ?? "")"
+            gym["region"] = "hoenn"
+            gym["order"] = (gym["order"] as? Int ?? 0) + 8
+            gyms.append(gym)
+        }
+        var leagues = try objects(LeagueCatalog.shared.all)
+        var final = try unwrap(leagues.last)
+        leagues[leagues.count - 1]["reward"] = "hoenn"
+        final["id"] = "hoenn"
+        final["requiredMedals"] = 24
+        leagues.append(final)
+
+        func data(_ key: String, _ items: [[String: Any]]) throws -> Data {
+            try JSONSerialization.data(withJSONObject: ["schemaVersion": 1, "source": "test", key: items])
+        }
+        return GameStore(
+            gymCatalog: try GymCatalog(data: data("gyms", gyms)),
+            leagueCatalog: try LeagueCatalog(data: data("leagues", leagues)),
+            file: StateFileStore(url: TemporaryFiles.uniqueDirectory().appendingPathComponent("state.json")),
+            rng: SeededRandomProvider(seed: 12)
+        )
+    }
+
+    static func testThirdRegionCountsTheSecond() throws {
+        let store = try threeRegionStore()
+        expectEqual(store.gymCatalog.regions, ["kanto", "johto", "hoenn"])
+        store.chooseStarter(speciesID: 7)
+        store.debugOpenRegion("johto")
+        store.debugWinLeague("johto")
+        for id in kantoIDs(150) { store.debugRegister(speciesID: id) }
+
+        let transfer = try unwrap(store.transfer(to: "hoenn"))
+        expectEqual(transfer.from, "johto", "el barco a Hoenn sale de Johto")
+        expectFalse(transfer.isOpen, "150 de Kanto no valen para ir a Hoenn")
+        expectFalse(store.isOpen(region: "hoenn"))
+
+        for id in dex.all.filter({ $0.homeRegion == "Johto" }).prefix(GameRules.regionTransferSpecies).map(\.id) {
+            store.debugRegister(speciesID: id)
+        }
+        expectTrue(store.isOpen(region: "hoenn"), "con las de Johto, sí")
+        expectNil(store.transfer(to: "kanto"), "a la primera no se llega en barco")
     }
 
     private static func kantoIDs(_ count: Int) -> [Int] {
