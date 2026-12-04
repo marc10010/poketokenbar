@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-09-09T11:15:52.356Z",
- "source": "PokeAPI /pokemon/{id}/encounters filtrado a rojo, azul, amarillo, oro, plata y cristal",
+ "generatedAt": "2026-12-04T09:50:29.123Z",
+ "source": "PokeAPI /pokemon/{id}/encounters: Kanto y Johto de rojo a cristal, Hoenn de rubí, zafiro y esmeralda",
  "note": "El agrupamiento de áreas a zonas es curado; los encuentros son de la API.",
  "zones": [
   {
@@ -540,6 +540,7 @@
    "name": "Monte Plateado",
    "region": "kanto",
    "unlock": {
+    "region": "johto",
     "champion": true
    },
    "species": [
@@ -991,6 +992,7 @@
    "name": "Cueva Celeste",
    "region": "kanto",
    "unlock": {
+    "region": "johto",
     "champion": true
    },
    "species": [
@@ -1023,6 +1025,489 @@
     129,
     132,
     150
+   ]
+  },
+  {
+   "id": "rutas-hoenn-sur",
+   "name": "Rutas del sur de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 16
+   },
+   "species": [
+    72,
+    118,
+    129,
+    183,
+    252,
+    255,
+    258,
+    261,
+    263,
+    265,
+    270,
+    273,
+    276,
+    278,
+    279,
+    280,
+    283,
+    298,
+    319,
+    320,
+    341
+   ]
+  },
+  {
+   "id": "bosque-petalia",
+   "name": "Bosque Petalia",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 16
+   },
+   "species": [
+    261,
+    263,
+    265,
+    266,
+    268,
+    276,
+    285,
+    287
+   ]
+  },
+  {
+   "id": "cueva-granito",
+   "name": "Cueva Granito",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 17
+   },
+   "species": [
+    41,
+    63,
+    74,
+    296,
+    299,
+    302,
+    303,
+    304
+   ]
+  },
+  {
+   "id": "rutas-hoenn-centro",
+   "name": "Rutas centrales de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 18
+   },
+   "species": [
+    43,
+    63,
+    72,
+    118,
+    129,
+    183,
+    261,
+    263,
+    273,
+    276,
+    278,
+    279,
+    283,
+    290,
+    293,
+    300,
+    309,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    320,
+    341
+   ]
+  },
+  {
+   "id": "rutas-hoenn-norte",
+   "name": "Rutas del norte de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 19
+   },
+   "species": [
+    27,
+    39,
+    66,
+    72,
+    74,
+    118,
+    129,
+    183,
+    218,
+    227,
+    270,
+    271,
+    273,
+    274,
+    276,
+    277,
+    278,
+    279,
+    283,
+    320,
+    322,
+    327,
+    333,
+    335,
+    336,
+    339
+   ]
+  },
+  {
+   "id": "nueva-malvalona",
+   "name": "Nueva Malvalona",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 19
+   },
+   "species": [
+    81,
+    82,
+    100,
+    101
+   ]
+  },
+  {
+   "id": "cascada-meteoro",
+   "name": "Cascada Meteoro",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 19
+   },
+   "species": [
+    41,
+    42,
+    118,
+    129,
+    337,
+    338,
+    339,
+    340,
+    371
+   ]
+  },
+  {
+   "id": "monte-cenizo",
+   "name": "Monte Cenizo",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 19
+   },
+   "species": [
+    66,
+    74,
+    75,
+    88,
+    101,
+    109,
+    218,
+    322,
+    324,
+    325
+   ]
+  },
+  {
+   "id": "desierto",
+   "name": "Desierto",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 20
+   },
+   "species": [
+    27,
+    74,
+    118,
+    129,
+    132,
+    183,
+    273,
+    283,
+    293,
+    294,
+    296,
+    328,
+    331,
+    339,
+    343,
+    345,
+    347,
+    377
+   ]
+  },
+  {
+   "id": "rutas-hoenn-este",
+   "name": "Rutas del este de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 21
+   },
+   "species": [
+    43,
+    44,
+    72,
+    118,
+    129,
+    183,
+    261,
+    262,
+    263,
+    264,
+    273,
+    278,
+    279,
+    283,
+    300,
+    309,
+    310,
+    311,
+    318,
+    319,
+    320,
+    339,
+    349,
+    351,
+    352,
+    353,
+    355,
+    357,
+    359,
+    379
+   ]
+  },
+  {
+   "id": "mar-hoenn-sur",
+   "name": "Mar del sur de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 21
+   },
+   "species": [
+    72,
+    73,
+    129,
+    278,
+    279,
+    320
+   ]
+  },
+  {
+   "id": "monte-pirico",
+   "name": "Monte Pírico",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 22
+   },
+   "species": [
+    37,
+    278,
+    307,
+    353,
+    355,
+    358
+   ]
+  },
+  {
+   "id": "zona-safari-hoenn",
+   "name": "Zona Safari de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 22
+   },
+   "species": [
+    25,
+    43,
+    44,
+    54,
+    55,
+    74,
+    84,
+    85,
+    111,
+    118,
+    119,
+    127,
+    129,
+    163,
+    165,
+    167,
+    177,
+    178,
+    179,
+    183,
+    190,
+    191,
+    194,
+    195,
+    202,
+    203,
+    204,
+    207,
+    209,
+    213,
+    214,
+    216,
+    223,
+    224,
+    228,
+    231,
+    234,
+    241
+   ]
+  },
+  {
+   "id": "mar-hoenn-este",
+   "name": "Mar del este de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 23
+   },
+   "species": [
+    72,
+    116,
+    120,
+    129,
+    130,
+    170,
+    222,
+    278,
+    279,
+    319,
+    320,
+    321,
+    360,
+    366,
+    369,
+    370,
+    374,
+    378,
+    380,
+    381
+   ]
+  },
+  {
+   "id": "cueva-cardumen",
+   "name": "Cueva Cardumen",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 23
+   },
+   "species": [
+    41,
+    42,
+    72,
+    129,
+    320,
+    361,
+    363
+   ]
+  },
+  {
+   "id": "cueva-abisal",
+   "name": "Cueva Abisal",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 23
+   },
+   "species": [
+    41,
+    42,
+    72,
+    101,
+    129,
+    320
+   ]
+  },
+  {
+   "id": "cueva-ancestral",
+   "name": "Cueva Ancestral",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 24
+   },
+   "species": [
+    41,
+    42,
+    302,
+    303,
+    382,
+    383
+   ]
+  },
+  {
+   "id": "torre-cielo",
+   "name": "Torre Cielo",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 24
+   },
+   "species": [
+    42,
+    302,
+    303,
+    334,
+    344,
+    354,
+    356,
+    384
+   ]
+  },
+  {
+   "id": "calle-victoria-hoenn",
+   "name": "Calle Victoria de Hoenn",
+   "region": "hoenn",
+   "unlock": {
+    "region": "hoenn",
+    "medals": 24
+   },
+   "species": [
+    41,
+    42,
+    74,
+    75,
+    118,
+    129,
+    293,
+    294,
+    296,
+    297,
+    302,
+    303,
+    304,
+    305,
+    307,
+    308,
+    339,
+    340
    ]
   }
  ],
@@ -1078,12 +1563,53 @@
   212,
   219,
   221,
-  224,
   229,
   230,
   233,
   237,
   242,
-  248
+  248,
+  253,
+  254,
+  256,
+  257,
+  259,
+  260,
+  267,
+  269,
+  272,
+  275,
+  281,
+  282,
+  284,
+  286,
+  288,
+  289,
+  291,
+  292,
+  295,
+  301,
+  306,
+  317,
+  323,
+  326,
+  329,
+  330,
+  332,
+  342,
+  346,
+  348,
+  350,
+  362,
+  364,
+  365,
+  367,
+  368,
+  372,
+  373,
+  375,
+  376,
+  385,
+  386
  ]
 }

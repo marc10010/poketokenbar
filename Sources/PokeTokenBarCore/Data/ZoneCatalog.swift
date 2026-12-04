@@ -1,7 +1,7 @@
 import Foundation
 
-/// Catálogo de zonas. Los encuentros vienen de PokeAPI filtrados a Gen 1 y 2;
-/// el agrupamiento de las 163 áreas en zonas jugables es curado
+/// Catálogo de zonas. Los encuentros vienen de PokeAPI, cada región de sus juegos;
+/// el agrupamiento de sus áreas en zonas jugables es curado
 /// (`tools/generate_zones.mjs`).
 public final class ZoneCatalog: @unchecked Sendable {
     public static let shared: ZoneCatalog = {
@@ -13,7 +13,7 @@ public final class ZoneCatalog: @unchecked Sendable {
     }()
 
     public let all: [Zone]
-    /// Sin encuentro salvaje en Gen 1/2. Red de seguridad: se ofrecen en
+    /// Sin encuentro salvaje en sus juegos. Red de seguridad: se ofrecen en
     /// cualquier zona, pero solo en el tier más difícil entre "raro" y el
     /// suyo, para que un legendario no se abarate.
     public let unassigned: Set<Int>

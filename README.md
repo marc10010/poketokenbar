@@ -677,25 +677,34 @@ Eso hace legible el "¿por qué no me sale?": la ficha de la Pokédex dice dónd
 vive cada uno y, si está cerrado, qué falta para abrirlo. Sustituye a que el
 único gate visible fuera el tier.
 
-El reparto **no se inventa**: sale de `/pokemon/{id}/encounters` de PokeAPI
-filtrado a rojo, azul, amarillo, oro, plata y cristal. Son 163 áreas para los
-251, demasiadas para ser zonas jugables, así que `tools/generate_zones.mjs` las
-agrupa en 32 con reglas curadas — los encuentros son de la API, el agrupamiento
-es nuestro y se revisa a mano.
+El reparto **no se inventa**: sale de `/pokemon/{id}/encounters` de PokeAPI,
+y cada región lee solo sus juegos: Kanto y Johto de rojo a cristal, Hoenn de
+rubí, zafiro y esmeralda. Son cientos de áreas, demasiadas para ser zonas
+jugables, así que `tools/generate_zones.mjs` las agrupa en 51 con reglas
+curadas — los encuentros son de la API, el agrupamiento es nuestro y se revisa
+a mano. Lo único añadido a mano es Azurill, que en Hoenn solo sale de huevo y
+va a las rutas del sur con Marill.
 
 La curva medida, en formas base (las únicas que aparecen en libertad):
 
 | Progreso | Zonas | Especies | Formas base |
 |---|---|---|---|
-| 0 medallas | 1 | 56 | 46 |
-| 4 medallas | 10 | 120 | 90 |
-| Johto entero (8) | 19 | 137 | 101 |
-| Kanto abierta | 23 | 163 | 109 |
-| Campeón | 32 | 193 | 128 |
+| 0 medallas | 1 | 92 | 50 |
+| 4 medallas | 6 | 125 | 72 |
+| Kanto entera (8) | 11 | 148 | 82 |
+| Johto abierta | 15 | 164 | 97 |
+| Johto entera (16) | 30 | 190 | 115 |
+| Campeón | 32 | 193 | 116 |
+| Hoenn abierta (16) | 34 | 214 | 133 |
+| Hoenn entera (24) | 51 | 287 | 181 |
 
-**Sin zona no se caza.** 58 especies no tienen ningún encuentro salvaje en Gen
-1/2: 57 son formas evolucionadas, que aquí se consiguen evolucionando, y la que
-queda es **Mew**, que es un hito. Antes había una red que las ofrecía en el tier
+Las zonas de Hoenn ya están en el catálogo, pero no se abren hasta que una liga
+abra la región.
+
+**Sin zona no se caza.** 99 especies no tienen ningún encuentro salvaje en sus
+juegos: casi todas son formas evolucionadas, que aquí se consiguen
+evolucionando, y las formas base que quedan son **Mew, Jirachi y Deoxys**,
+legendarios de evento que van por hito. Antes había una red que las ofrecía en el tier
 más difícil entre "raro" y el suyo; con la zona como bombo único esa red no
 tiene dónde engancharse, y no se pierde nada porque no pescaba a nadie.
 
@@ -715,8 +724,10 @@ Dos cosas salen de la zona y no del tier:
 
 - **Cuánto aguanta.** `HP(d) = 60.000 · 1,0595^(d−1)`, donde `d` es la
   profundidad: el puesto de la zona en el orden de apertura. De las Rutas del
-  sur de Kanto (60.000) al Monte Plateado (359.982) hay **×6**. Dentro de una
-  zona todos aguantan lo mismo: un raro sale menos, no pesa más.
+  sur de Kanto (60.000) al Monte Plateado (359.982) hay **×6**, y Hoenn sigue
+  la misma curva detrás: de 381.401 en sus primeras rutas a 1.079.442 en la
+  Torre Cielo. Dentro de una zona todos aguantan lo mismo: un raro sale menos,
+  no pesa más.
 - **Quién sale.** La rareza pasa a ser **probabilidad**: 45 % común, 33 % poco
   común, 22 % raro entre las especies de esa zona, y el peso de un tier que la
   zona no tiene se reparte entre los demás.

@@ -19,12 +19,14 @@ public struct ZoneUnlock: Codable, Hashable, Sendable {
     public var requiredRegion: String? { region }
     public var requiresChampion: Bool { champion == true }
 
-    /// Orden en que se van abriendo: primero la región 1 por medallas, luego
-    /// las que piden otra región, y al final las que piden ser Campeón. Es el
-    /// orden en que el jugador las ve aparecer.
+    /// Orden en que se van abriendo: región a región en el orden de las
+    /// generaciones, y dentro de cada una por medallas, con las de Campeón al
+    /// final de la suya. Es el orden en que el jugador las ve aparecer.
     public var unlockOrder: (Int, Int) {
-        let phase = requiresChampion ? 2 : (requiredRegion != nil ? 1 : 0)
-        return (phase, requiredMedals)
+        let rank = requiredRegion.map { region in
+            GameRules.regionsByGeneration.firstIndex { $0.lowercased() == region } ?? GameRules.regionsByGeneration.count
+        } ?? 0
+        return (rank * 2 + (requiresChampion ? 1 : 0), requiredMedals)
     }
 
     public func label(openRegions: Set<String>) -> String {
@@ -56,7 +58,7 @@ public struct ZoneCatalogFile: Codable, Sendable {
     public let source: String
     public let note: String
     public let zones: [Zone]
-    /// Especies sin encuentro salvaje en Gen 1/2. Casi todas son formas
+    /// Especies sin encuentro salvaje en sus juegos. Casi todas son formas
     /// evolucionadas, que aquí se consiguen evolucionando.
     public let unassigned: [Int]
 }
