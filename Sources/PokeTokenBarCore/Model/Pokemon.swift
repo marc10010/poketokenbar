@@ -22,9 +22,8 @@ public struct Pokemon: Codable, Hashable, Identifiable, Sendable {
     public var isBaseForm: Bool { stage == 0 }
 
     /// Región de origen. Se dice en la UI en vez de la generación porque es lo
-    /// que el jugador ve: la región 1 es **Kanto** (Gen 1, #001-151) y la 2 es
-    /// **Johto** (Gen 2, #152-251).
-    public var homeRegion: String { generation == 1 ? "Kanto" : "Johto" }
+    /// que el jugador ve: la región N es la de la Gen N.
+    public var homeRegion: String { GameRules.regionName(ofGeneration: generation) }
     /// Etiqueta completa, para cuando el número de Pokédex también importa.
     public var regionLabel: String { "\(homeRegion) · Gen \(generation)" }
     public var displayTypes: String { types.map(\.capitalized).joined(separator: " / ") }

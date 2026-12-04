@@ -45,9 +45,9 @@ struct MetricsList: View {
             Row(label: "Tokens totales", value: Fmt.tokens(store.totalTokens)),
             Row(label: "Este mes", value: Fmt.tokens(store.monthTokens)),
             Row(label: "Daño por token", value: damage),
-            Row(label: "Bonus de colección", value: "+\(Fmt.rate(store.collectionBonus)) por \(store.pokedexCaptured)/251"),
+            Row(label: "Bonus de colección", value: "+\(Fmt.rate(store.collectionBonus)) por \(store.pokedexCaptured)/\(store.pokedex.all.count)"),
             Row(label: "Rango", value: "\(store.rank.label) · \(store.medals)/16 medallas"),
-            Row(label: "Especies conseguidas", value: "\(store.speciesCaught) / 251"),
+            Row(label: "Especies conseguidas", value: "\(store.speciesCaught) / \(store.pokedex.all.count)"),
             Row(label: "Capturas totales", value: Fmt.tokens(store.state.box.count)),
         ]
         switch style {

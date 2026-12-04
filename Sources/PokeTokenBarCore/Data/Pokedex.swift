@@ -45,8 +45,13 @@ public final class Pokedex: @unchecked Sendable {
 
     public subscript(id: Int) -> Pokemon? { byID[id] }
 
+    /// Generaciones presentes, con su región, para los selectores de la UI.
+    public var generations: [(generation: Int, region: String)] {
+        Set(all.map(\.generation)).sorted().map { ($0, GameRules.regionName(ofGeneration: $0)) }
+    }
+
     public func require(_ id: Int) -> Pokemon {
-        guard let mon = byID[id] else { fatalError("especie #\(id) fuera de la Pokédex #1-#251") }
+        guard let mon = byID[id] else { fatalError("especie #\(id) fuera de la Pokédex #1-#\(all.count)") }
         return mon
     }
 

@@ -100,7 +100,7 @@ struct BoxToolbar: View {
         if store.boxFilter.isActive {
             return "\(shown) de \(total) huecos"
         }
-        return "\(total) huecos · \(species)/251 especies · \(Fmt.tokens(store.state.box.count)) capturas"
+        return "\(total) huecos · \(species)/\(store.pokedex.all.count) especies · \(Fmt.tokens(store.state.box.count)) capturas"
     }
 
     private var filterMenu: some View {
@@ -125,9 +125,8 @@ struct BoxToolbar: View {
                 get: { store.boxFilter.generation ?? 0 },
                 set: { store.boxFilter.generation = $0 == 0 ? nil : $0 }
             )) {
-                Text("Las dos").tag(0)
-                Text("Kanto").tag(1)
-                Text("Johto").tag(2)
+                Text("Todas").tag(0)
+                ForEach(store.pokedex.generations, id: \.generation) { Text($0.region).tag($0.generation) }
             }
 
             Divider()

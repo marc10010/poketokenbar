@@ -142,7 +142,7 @@ public final class GameStore: ObservableObject {
     /// Campeón: se ha ganado la liga cuyo premio es el título. Sale del
     /// catálogo, no de comparar el id de la liga con "kanto".
     public var isChampion: Bool {
-        guard let final = leagueCatalog.all.first(where: { $0.reward == .champion }) else { return false }
+        guard let final = leagueCatalog.all.first(where: { $0.reward.isChampion }) else { return false }
         return state.leagues.wonIDs.contains(final.id)
     }
 
@@ -181,7 +181,10 @@ public final class GameStore: ObservableObject {
 
     public func transfer(to region: String) -> RegionTransfer? {
         guard let league = leagueCatalog.all.first(where: { $0.reward.opensRegion == region }) else { return nil }
-        let previous = gymCatalog.regions.first ?? "johto"
+        // El barco sale de la región anterior, no de la primera.
+        let regions = gymCatalog.regions
+        guard let index = regions.firstIndex(of: region), index > 0 else { return nil }
+        let previous = regions[index - 1]
         let registered = registeredSpecies(of: previous)
         let won = state.leagues.wonIDs.contains(league.id)
         let grandfathered = state.grandfatheredRegions.contains(region)
@@ -229,7 +232,7 @@ public final class GameStore: ObservableObject {
     /// Si una región de gimnasios está abierta. La primera siempre lo está.
     public func isOpen(region: String) -> Bool {
         guard region != gymCatalog.regions.first else { return true }
-        return transfer(to: region)?.isOpen ?? state.leagues.wonIDs.contains("johto")
+        return transfer(to: region)?.isOpen ?? false
     }
 
     public var unlockedZones: [Zone] { zoneCatalog.unlocked(zoneAccess) }
@@ -595,8 +598,12 @@ public final class GameStore: ObservableObject {
     /// jefes dejarían de ser un problema de cobertura de tipos para ser uno de
     /// acumulación, que es justo lo que se quería evitar.
     public var collectionBonus: Double {
-        let ratio = Double(pokedexCaptured) / 251.0
-        return min(GameRules.collectionBonusCap, max(0, ratio) * GameRules.collectionBonusCap)
+        min(collectionBonusMax, Double(max(0, pokedexCaptured)) * GameRules.collectionBonusPerSpecies)
+    }
+
+    /// Techo del bonus: crece con la Pokédex, a razón de lo que vale cada especie.
+    public var collectionBonusMax: Double {
+        Double(pokedex.all.count) * GameRules.collectionBonusPerSpecies
     }
 
     /// Cruce de tipos del compañero activo contra el rival actual.

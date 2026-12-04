@@ -99,6 +99,17 @@ public enum GameRules {
     /// contra salvajes, así que no toca el equilibrio de los jefes.
     public static let collectionBonusCap = 3.0
 
+    /// Cada especie vale siempre lo mismo: así abrir una región no baja el
+    /// bonus, solo sube el techo. Calibrado con la Pokédex de 251.
+    public static let collectionBonusPerSpecies = collectionBonusCap / 251
+
+    /// Nombre de la región de cada generación, en orden de juego.
+    public static let regionsByGeneration = ["Kanto", "Johto", "Hoenn"]
+
+    public static func regionName(ofGeneration generation: Int) -> String {
+        regionsByGeneration.indices.contains(generation - 1) ? regionsByGeneration[generation - 1] : "Gen \(generation)"
+    }
+
     /// Lo que suma cada etapa evolutiva al daño por token. Criar un Pokémon
     /// vale lo mismo delante de un líder que delante de un salvaje: tenerlo en
     /// un solo sitio hacía que evolucionar no sirviera de nada mientras cazas,

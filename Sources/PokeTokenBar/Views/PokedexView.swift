@@ -40,7 +40,7 @@ struct PokedexView: View {
                 .buttonStyle(.link)
             }
             Spacer()
-            Text("\(store.pokedexCaptured)/251 · \(store.pokedexSeen) vistos · +\(Fmt.rate(store.collectionBonus)) de daño")
+            Text("\(store.pokedexCaptured)/\(store.pokedex.all.count) · \(store.pokedexSeen) vistos · +\(Fmt.rate(store.collectionBonus)) de daño")
                 .font(.caption.monospaced())
                 .foregroundStyle(.secondary)
         }
@@ -56,7 +56,7 @@ struct PokedexView: View {
 
     /// Lo que no se puede tener, dicho una vez y sin dramatismo.
     private var branchNotice: some View {
-        Text("\(store.pokedex.registrableCount) de los 251 son alcanzables: los otros \(store.pokedex.alternateBranchCount) son ramas alternativas de una línea (Eevee, Gloom, Poliwhirl, Slowpoke, Tyrogue) y con un ejemplar por línea solo se puede tener una.")
+        Text("\(store.pokedex.registrableCount) de los \(store.pokedex.all.count) son alcanzables: los otros \(store.pokedex.alternateBranchCount) son ramas alternativas de una línea (Eevee, Gloom, Poliwhirl, Slowpoke, Tyrogue) y con un ejemplar por línea solo se puede tener una.")
             .font(.system(size: 9))
             .foregroundStyle(.secondary)
             .fixedSize(horizontal: false, vertical: true)
@@ -89,9 +89,8 @@ struct PokedexView: View {
                     get: { store.pokedexFilter.generation ?? 0 },
                     set: { store.pokedexFilter.generation = $0 == 0 ? nil : $0 }
                 )) {
-                    Text("Las dos regiones").tag(0)
-                    Text("Kanto").tag(1)
-                    Text("Johto").tag(2)
+                    Text("Todas las regiones").tag(0)
+                    ForEach(store.pokedex.generations, id: \.generation) { Text($0.region).tag($0.generation) }
                 }
                 .labelsHidden()
                 .frame(width: 140)

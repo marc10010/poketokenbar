@@ -55,7 +55,7 @@ enum LeagueTests: TestSuite {
                 )
             }
         }
-        expectEqual(leagues["kanto"]?.reward, .johto, "la primera abre la región 2")
+        expectEqual(leagues["kanto"]?.reward, .opens("johto"), "la primera abre la región 2")
         expectEqual(leagues["johto"]?.reward, .champion, "y la segunda da el título")
     }
 

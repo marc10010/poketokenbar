@@ -16,31 +16,35 @@ public struct LeagueMember: Codable, Hashable, Sendable {
     }
 }
 
-/// Qué abre ganar una liga.
-public enum LeagueReward: String, Codable, Hashable, Sendable {
-    /// Abre la región de Kanto: sus gimnasios y sus zonas.
-    case kanto
-    /// Abre la región de Johto.
-    case johto
-    /// Campeón: abre Cueva Celeste y el título.
-    case champion
-
-    public var label: String {
-        switch self {
-        case .kanto: return "Abre la región de Kanto"
-        case .johto: return "Abre la región de Johto"
-        case .champion: return "Campeón · abre Cueva Celeste y el Monte Plateado"
-        }
-    }
-
+/// Qué abre ganar una liga: una región o el título. En el JSON es el id de
+/// la región o `"champion"`, para que una región nueva sea solo datos.
+public struct LeagueReward: Codable, Hashable, Sendable {
     /// Región de gimnasios que abre, si abre alguna. La usa la UI para decir
     /// qué hay que ganar para poder retar a los gimnasios de esa región.
-    public var opensRegion: String? {
-        switch self {
-        case .kanto: return "kanto"
-        case .johto: return "johto"
-        case .champion: return nil
-        }
+    public let opensRegion: String?
+
+    public static let champion = LeagueReward(opensRegion: nil)
+    public static func opens(_ region: String) -> LeagueReward { LeagueReward(opensRegion: region) }
+
+    public var isChampion: Bool { opensRegion == nil }
+
+    public var label: String {
+        opensRegion.map { "Abre la región de \($0.capitalized)" }
+            ?? "Campeón · abre Cueva Celeste y el Monte Plateado"
+    }
+
+    public init(from decoder: Decoder) throws {
+        let raw = try decoder.singleValueContainer().decode(String.self)
+        opensRegion = raw == "champion" ? nil : raw
+    }
+
+    public func encode(to encoder: Encoder) throws {
+        var container = encoder.singleValueContainer()
+        try container.encode(opensRegion ?? "champion")
+    }
+
+    private init(opensRegion: String?) {
+        self.opensRegion = opensRegion
     }
 }
 

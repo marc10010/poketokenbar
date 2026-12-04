@@ -61,7 +61,7 @@ public struct ProgressLadder {
         let regions = gyms.regions
         let second = regions.count > 1 ? regions[1] : nil
         let gate = second.flatMap { region in leagues.all.first { $0.reward.opensRegion == region } }
-        let final = leagues.all.first { $0.reward == .champion }
+        let final = leagues.all.first { $0.reward.isChampion }
         let secondOpen = gate.map { wonLeagues.contains($0.id) } ?? true
         let champion = final.map { wonLeagues.contains($0.id) } ?? false
 
